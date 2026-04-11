@@ -3,6 +3,19 @@
     padding: 0;
     box-sizing: border-box;
 }
+av.lien ul{
+    display: flex;
+    list-style: none;
+}
+nav.lien ul li{
+    text-decoration: none;
+    color:black;
+    font-weight: 400;
+    transition: color 0.3s;
+}
+nav.lien ul li a:hover{
+    color:black;
+}
 body{
     background-color: #f7a8b8;
     color: #0000;
